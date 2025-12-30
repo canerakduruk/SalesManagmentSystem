@@ -34,9 +34,9 @@
             tableLayoutPanel1 = new TableLayoutPanel();
             btnUpdate = new Button();
             btnAdd = new Button();
-            btnDelete = new Button();
             txtCustomerName = new TextBox();
             lblBarcodeNo = new Label();
+            button1 = new Button();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvCustomers).BeginInit();
             tableLayoutPanel1.SuspendLayout();
@@ -71,9 +71,9 @@
             tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.3333321F));
             tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.3333321F));
             tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.3333321F));
+            tableLayoutPanel1.Controls.Add(button1, 1, 0);
             tableLayoutPanel1.Controls.Add(btnUpdate, 2, 0);
             tableLayoutPanel1.Controls.Add(btnAdd, 0, 0);
-            tableLayoutPanel1.Controls.Add(btnDelete, 1, 0);
             tableLayoutPanel1.Dock = DockStyle.Bottom;
             tableLayoutPanel1.Location = new Point(0, 929);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
@@ -119,24 +119,6 @@
             btnAdd.UseVisualStyleBackColor = true;
             btnAdd.Click += btnAdd_Click;
             // 
-            // btnDelete
-            // 
-            btnDelete.Dock = DockStyle.Fill;
-            btnDelete.FlatAppearance.BorderSize = 0;
-            btnDelete.FlatStyle = FlatStyle.Flat;
-            btnDelete.Font = new Font("Segoe UI", 12F);
-            btnDelete.ForeColor = Color.Snow;
-            btnDelete.Image = (Image)resources.GetObject("btnDelete.Image");
-            btnDelete.ImageAlign = ContentAlignment.MiddleRight;
-            btnDelete.Location = new Point(527, 3);
-            btnDelete.Name = "btnDelete";
-            btnDelete.Padding = new Padding(10, 0, 32, 0);
-            btnDelete.Size = new Size(518, 194);
-            btnDelete.TabIndex = 13;
-            btnDelete.Text = "Sil";
-            btnDelete.UseVisualStyleBackColor = true;
-            btnDelete.Click += btnDelete_Click;
-            // 
             // txtCustomerName
             // 
             txtCustomerName.Location = new Point(365, 318);
@@ -154,6 +136,24 @@
             lblBarcodeNo.Size = new Size(198, 38);
             lblBarcodeNo.TabIndex = 32;
             lblBarcodeNo.Text = "Müşteri Adı";
+            // 
+            // button1
+            // 
+            button1.Dock = DockStyle.Fill;
+            button1.FlatAppearance.BorderSize = 0;
+            button1.FlatStyle = FlatStyle.Flat;
+            button1.Font = new Font("Segoe UI", 12F);
+            button1.ForeColor = Color.Snow;
+            button1.Image = (Image)resources.GetObject("button1.Image");
+            button1.ImageAlign = ContentAlignment.MiddleRight;
+            button1.Location = new Point(527, 3);
+            button1.Name = "button1";
+            button1.Padding = new Padding(10, 0, 32, 0);
+            button1.Size = new Size(518, 194);
+            button1.TabIndex = 17;
+            button1.Text = "Sil";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += btnDelete_Click;
             // 
             // FrmCustomers
             // 
@@ -186,8 +186,8 @@
         private TableLayoutPanel tableLayoutPanel1;
         private Button btnUpdate;
         private Button btnAdd;
-        private Button btnDelete;
         private TextBox txtCustomerName;
         private Label lblBarcodeNo;
+        private Button button1;
     }
 }

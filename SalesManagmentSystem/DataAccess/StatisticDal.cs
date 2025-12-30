@@ -14,7 +14,7 @@ namespace SalesManagmentSystem.DataAccess
                 using (SQLiteCommand cmd = new SQLiteCommand(query, conn))
                 {
                     object result = cmd.ExecuteScalar();
-                    return (result == null || result == DBNull.Value) ? "0" : result.ToString();
+                    return (result == null || result == DBNull.Value) ? "0" : result.ToString()!;
                 }
             }
         }

@@ -41,7 +41,6 @@ namespace SalesManagmentSystem.Forms
             {
                 Category category = new Category();
                 category.CategoryName = txtCategoryName.Text.Trim();
-
                 _dal.Add(category);
                 MessageBox.Show("Kategori eklendi.");
                 LoadData();

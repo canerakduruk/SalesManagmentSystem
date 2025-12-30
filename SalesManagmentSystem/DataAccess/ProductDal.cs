@@ -19,10 +19,10 @@ namespace SalesManagmentSystem.DataAccess
                         p.ProductId, 
                         p.Barcode, 
                         p.ProductName, 
-                        c.CategoryName,  -- Kullanıcı bunu görsün
+                        c.CategoryName,  
                         p.Price, 
                         p.StockQuantity,
-                        p.CategoryId     -- Güncelleme yaparken seçili getirmek için bu da lazım
+                        p.CategoryId     
                     FROM Products p
                     LEFT JOIN Categories c ON p.CategoryId = c.Categoryid";
 

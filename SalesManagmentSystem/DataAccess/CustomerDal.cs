@@ -13,7 +13,6 @@ namespace SalesManagmentSystem.DataAccess
             DataTable dt = new DataTable();
             using (SQLiteConnection conn = db.GetConnection())
             {
-                // Müşterileri isme göre sıralı getir
                 string sql = "SELECT * FROM Customers ORDER BY CustomerName ASC";
                 SQLiteDataAdapter da = new SQLiteDataAdapter(sql, conn);
                 da.Fill(dt);

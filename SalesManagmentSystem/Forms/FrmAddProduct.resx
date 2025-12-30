@@ -118,6 +118,16 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="button1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAACxMAAAsTAQCanBgAAADISURBVFhH7ZdJDsIwEARz4ksI8T+WfyZ8Y9BItoQqieym
+        zQWlbu1Jl+Oc4mk66CQiThHxjIhXrMm1Rz7D3jDK5i3u7A3j4+TnjdmlzBbOhlGPyPVKa95NFY2G++zC
+        4ii4T5OviwW3bwvc/krgZhkK3CxDgZtlKHCzDAVulqHAzTIUuFmGAjfLUOBmGQrcLEOBm2UocLMMBW6W
+        ocDNMq7A7adgKY4rZy2yU7ozZ93kL3Y9hcGN3m7KRSRfon4JhTk3/+lF5eBveAPhXSCHiGXI5QAAAABJ
+        RU5ErkJggg==
+</value>
+  </data>
   <data name="btnUpdate.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
@@ -146,15 +156,6 @@
         B5Jr6RmH3hb44Bh1BxLhI1nzWWo51FJn0pe44LTmSrvYqj6SNTgT614/oUp+AtzwxqLtVZfu9Z1La6pd
         Y4bVb94HcAl45sAlKHMnLuA/0Desfu606s+Impeu1/rEgNulnXTChC6HoK7lc8Izg5oAAAAASUVORK5C
         YII=
-</value>
-  </data>
-  <data name="btnDelete.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
-        EwAACxMBAJqcGAAAAMhJREFUWEftl0kOwjAQBHPiSwjxP5Z/Jnxj0Ei2hCqJ7KbNBaVu7UmX45ziaTro
-        JCJOEfGMiFesybVHPsPeMMrmLe7sDePj5OeN2aXMFs6GUY/I9Upr3k0VjYb77MLiKLhPk6+LBbdvC9z+
-        SuBmGQrcLEOBm2UocLMMBW6WocDNMhS4WYYCN8tQ4GYZCtwsQ4GbZShwswwFbpahwM0yrsDtp2Apjitn
-        LbJTujNn3eQvdj2FwY3ebspFJF+ifgmFOTf/6UXl4G94A+FdIIeIZcjlAAAAAElFTkSuQmCC
 </value>
   </data>
 </root>
